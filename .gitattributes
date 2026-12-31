@@ -1,0 +1,4 @@
+*.xyenc binary
+*.bin binary
+latest.json text eol=lf
+README.md text eol=lf
