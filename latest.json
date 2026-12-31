@@ -3,11 +3,11 @@
   "version": "1.0.8",
   "format": "xyenc-v1",
   "file": "xiaoying-app-1.0.8.xyenc",
-  "bytes": 1036947,
-  "sha256": "6dde2d774a2939029baa7ceadc4e628d4b0295e60a9ecea1ca812f10100a62b5",
-  "zipBytes": 1036915,
-  "zipSha256": "81018ce37096befc99c28f87e48b7cfe6ae00641d1f56d21eb27b5cb7d22f4ba",
+  "bytes": 1037057,
+  "sha256": "6d9fcd3c9fcc553a30f55514e3d99f63fb677fe21aa7b215c6fc99ef2e18f289",
+  "zipBytes": 1037025,
+  "zipSha256": "6014888a50b20248d27b715f895e3ee3f5121b7d07620ab74bc3cc4aa1cbdd72",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
   "notes": "新增抖音生图三步工作流、800×800 白底图、流式去发品、新版五栏面板与双仓免令牌秒更",
-  "signature": "8+j7ye3kJ9l1QoZsPV+Q+bRrAhuI2BkjhR77xAwYXFTnfQAQD5WQ399iBX402xFrReA8O/dxli5U8LvZEqlaDQ=="
+  "signature": "9vKxnFFVtkEVArQazs9GjyahJlr04iDnQN3njP+vUPUX3iu1Ty6n9bvzHNK3GDqGOGiHTQPN4+NNnKdvuGLgDQ=="
 }
