@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.13",
-  "notes": "未激活或暂时无法核对授权时，也能在激活页检查更新。改进 Windows 更新交接和重启，减少重复自检与误回退，保留设备授权、店铺资料和历史任务。",
+  "version": "1.0.14",
+  "notes": "精简工作台按钮与浮层排布，消除桌面窗口透底重影。生图严格沿用 ERP 网站最新提示词，默认组织号 peichuang 并隔离换号会话；支持聚水潭负库存无到货单填 0 限售解锁，补齐商品库、生图与发品未选颜色前置防呆。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.13.xyenc",
-  "bytes": 1069417,
-  "sha256": "f5b96ca0c7dd7d95665c8b5f5a41beff0f0310eb2882ea4fef291da7aff16910",
-  "zipBytes": 1069385,
-  "zipSha256": "a4c7238647242b264ad9cb9f1c75506dfa87d9f7037eb3cc66533242fc4bfa9a",
+  "file": "xiaoying-app-1.0.14.xyenc",
+  "bytes": 1078567,
+  "sha256": "5328fc4639ce14b69505c12195883390477d5882f8db21aa485fd9a371b49583",
+  "zipBytes": 1078535,
+  "zipSha256": "4b8d23e56a54d703dda310a1326319fbc2130654b9979058f1e5a84f1f146cd9",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "signature": "cIvsI1n9d9xrcIClMCCCREsnuUl5v/qpq9UlIPpRj6Tpws7vTGsAxvwfZNErAMilTcN+cO0h9BmQQh3RJ/5MBQ=="
+  "signature": "Jp4cOVdR/BquGpjdxceiLAxFRow8sDOR/nah032ASpI6fHm3QpvmZqhyWWyb7lncueHF4ysWTuulaIi5j4tbDw=="
 }
