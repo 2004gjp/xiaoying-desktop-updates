@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.10.xyenc",
-  "bytes": 1044312,
-  "sha256": "03f248f2647a838c9fed5778c5df94f44afd83cef358e3585ea64c059154ef77",
-  "zipBytes": 1044280,
-  "zipSha256": "e1a195833cab602dd45d6a343cb5d2d4b9a1f1318b0a0a171f49f224b274ea4e",
+  "file": "xiaoying-app-1.0.11.xyenc",
+  "bytes": 1051801,
+  "sha256": "bab04e44e0fbf727e714ea7790cd0f0d07747b02b58459ec25638438cbf48726",
+  "zipBytes": 1051769,
+  "zipSha256": "7ea12f717ccaeec1b47fdef0bcdf1e2fff7128b1bcb1535d97fd88d6c23f93f8",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "notes": "对标原版v121启动机制：动态端口毫秒级切换、按工作目录指纹识别已有服务、独立server.pid服务登记与进程退出即时恢复，并含跨环境加固",
-  "signature": "ECu8hEEuQiBsDbdL7qDiFD8YhlhptwvhtUTZHag70bGzLFzGLKxmq9Q20oC0fPsooyXztdslrYCZMkbFj54ZDw=="
+  "notes": "永久修复在线热更新交接机制：采用脱离系统作业对象的独立接管进程与强制存活 ACK 握手，杜绝旧版提前退出导致新版未接手启动，并加固目录句柄隔离与无 WMI 回退校验",
+  "signature": "m4XPIz5cJviHzzrEVRRiAvLOpm1sdu77YqKOdverlOyp2j632Tq80Ks6/5Wdp3soGC0piY4++SvgLgXjqbsMCg=="
 }
