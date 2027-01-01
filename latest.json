@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.15",
-  "notes": "抖店专卖店已预选唯一品牌时自动沿用放行，支持英文品牌忽略大小写匹配；将店铺默认品牌移回明面展示，修改店铺运营设置后在任务队列直接点击重试即可按最新配置执行。",
+  "version": "1.0.16",
+  "notes": "识别网站针织/毛衣品类并自动确认抖店类目切换弹窗；清理水洗标自动识别预填的「其它 100%」避免材质超 100%；内置上衣四码（S–XL）尺码模板并提供发品准备阶段一键补尺码表与多店模板核对，存草稿不再因缺身高体重死拦；为旧标签页扫描增加限时保护防止任务卡死。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.15.xyenc",
-  "bytes": 1079808,
-  "sha256": "fdf36afb88cc6ed0b10a68dc58555e28ff3fe050e2860253e2588c64fc78eeb6",
-  "zipBytes": 1079776,
-  "zipSha256": "1c608d4d5bb75c2e96c11e3c0f708892f5cadf7b534d775a50d51c4360b33ac8",
+  "file": "xiaoying-app-1.0.16.xyenc",
+  "bytes": 1155033,
+  "sha256": "a17ebd7de8aa624f514632366fc7037cb6c6d40d7533b3c73c0426400f221024",
+  "zipBytes": 1155001,
+  "zipSha256": "e9da0fb764edf163b9cc009c2ab647fc4759e72076e67464bd11c705ce59e72d",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "signature": "gSAwzY58iZ/2SSzPXFsO9SL5ccXQ1xSYNQlGlwwWFiQn8kDivHZHf5HXXSRliaStg+FNdlvqgdsxK380MwPwAA=="
+  "signature": "TeaaaDgEDMzTNPveTU8yz3wVJ/rVdM02Hf16E+KeTndWvc3yQJAUlJbYU87BYKuQRTvMjd3SMALKYSi9WeHBCQ=="
 }
