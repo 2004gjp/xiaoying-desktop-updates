@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.11",
+  "version": "1.0.12",
+  "notes": "修复 Windows 更新时文件或目录被短暂占用导致升级中断的问题。更新程序就绪后才退出原窗口，保留设备授权、店铺资料和历史任务。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.11.xyenc",
-  "bytes": 1051801,
-  "sha256": "bab04e44e0fbf727e714ea7790cd0f0d07747b02b58459ec25638438cbf48726",
-  "zipBytes": 1051769,
-  "zipSha256": "7ea12f717ccaeec1b47fdef0bcdf1e2fff7128b1bcb1535d97fd88d6c23f93f8",
+  "file": "xiaoying-app-1.0.12.xyenc",
+  "bytes": 1068702,
+  "sha256": "2190ba243d9de98e021fb66cddaa53992f731ca0aa70209ce126fb9817cbee50",
+  "zipBytes": 1068670,
+  "zipSha256": "43fb7c4813f3ced6594198f696b8a6e32ca6ec28100ddcbcf7674bd3015ced24",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "notes": "永久修复在线热更新交接机制：采用脱离系统作业对象的独立接管进程与强制存活 ACK 握手，杜绝旧版提前退出导致新版未接手启动，并加固目录句柄隔离与无 WMI 回退校验",
-  "signature": "m4XPIz5cJviHzzrEVRRiAvLOpm1sdu77YqKOdverlOyp2j632Tq80Ks6/5Wdp3soGC0piY4++SvgLgXjqbsMCg=="
+  "signature": "THkTgmX3KDM//4v9GSPxfr07oLYPDqEf3tJyjSXPWNRlamdKl3S6TinU2wKZdcTctq1t5NvDBxOhf6GQcNT4AA=="
 }
