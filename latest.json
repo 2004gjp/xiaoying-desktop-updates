@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.16",
-  "notes": "识别网站针织/毛衣品类并自动确认抖店类目切换弹窗；清理水洗标自动识别预填的「其它 100%」避免材质超 100%；内置上衣四码（S–XL）尺码模板并提供发品准备阶段一键补尺码表与多店模板核对，存草稿不再因缺身高体重死拦；为旧标签页扫描增加限时保护防止任务卡死。",
+  "version": "1.0.17",
+  "notes": "重构店铺浏览器生命周期与同批多店调度：同一批次按店铺逐店顺序串行执行、单店未登录超时快速转店不卡后店；隔离卡死旧标签页防止拖垮整店端口，支持多标签页唤起、空创建页复用与自建工作页安全回收；兼容抖店新版保存草稿请求结构与成功弹窗消除误报待核对，规格确认防假导航卡死，存草稿容忍旧尺码模板体重断档。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.16.xyenc",
-  "bytes": 1155033,
-  "sha256": "a17ebd7de8aa624f514632366fc7037cb6c6d40d7533b3c73c0426400f221024",
-  "zipBytes": 1155001,
-  "zipSha256": "e9da0fb764edf163b9cc009c2ab647fc4759e72076e67464bd11c705ce59e72d",
+  "file": "xiaoying-app-1.0.17.xyenc",
+  "bytes": 1158075,
+  "sha256": "e8399e455a4f7e4241d9b760dabe2e377bfcf0ff63c6c4a17f1425b57237cf13",
+  "zipBytes": 1158043,
+  "zipSha256": "be06acc89d6b99852e1bb5a4c55ffb51b46573604e1d15aec7d674f501d5b65d",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "signature": "TeaaaDgEDMzTNPveTU8yz3wVJ/rVdM02Hf16E+KeTndWvc3yQJAUlJbYU87BYKuQRTvMjd3SMALKYSi9WeHBCQ=="
+  "signature": "2oBCckK6Pw+QxgC75swbEKTiUUwn1PPAyhyashNh1bb1/cQSm/mDP6q5t+w/bX57AnqblZxRteUINJepF65KCg=="
 }
