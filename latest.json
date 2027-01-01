@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.14",
-  "notes": "精简工作台按钮与浮层排布，消除桌面窗口透底重影。生图严格沿用 ERP 网站最新提示词，默认组织号 peichuang 并隔离换号会话；支持聚水潭负库存无到货单填 0 限售解锁，补齐商品库、生图与发品未选颜色前置防呆。",
+  "version": "1.0.15",
+  "notes": "抖店专卖店已预选唯一品牌时自动沿用放行，支持英文品牌忽略大小写匹配；将店铺默认品牌移回明面展示，修改店铺运营设置后在任务队列直接点击重试即可按最新配置执行。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.14.xyenc",
-  "bytes": 1078567,
-  "sha256": "5328fc4639ce14b69505c12195883390477d5882f8db21aa485fd9a371b49583",
-  "zipBytes": 1078535,
-  "zipSha256": "4b8d23e56a54d703dda310a1326319fbc2130654b9979058f1e5a84f1f146cd9",
+  "file": "xiaoying-app-1.0.15.xyenc",
+  "bytes": 1079808,
+  "sha256": "fdf36afb88cc6ed0b10a68dc58555e28ff3fe050e2860253e2588c64fc78eeb6",
+  "zipBytes": 1079776,
+  "zipSha256": "1c608d4d5bb75c2e96c11e3c0f708892f5cadf7b534d775a50d51c4360b33ac8",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "signature": "Jp4cOVdR/BquGpjdxceiLAxFRow8sDOR/nah032ASpI6fHm3QpvmZqhyWWyb7lncueHF4ysWTuulaIi5j4tbDw=="
+  "signature": "gSAwzY58iZ/2SSzPXFsO9SL5ccXQ1xSYNQlGlwwWFiQn8kDivHZHf5HXXSRliaStg+FNdlvqgdsxK380MwPwAA=="
 }
