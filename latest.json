@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.12",
-  "notes": "修复 Windows 更新时文件或目录被短暂占用导致升级中断的问题。更新程序就绪后才退出原窗口，保留设备授权、店铺资料和历史任务。",
+  "version": "1.0.13",
+  "notes": "未激活或暂时无法核对授权时，也能在激活页检查更新。改进 Windows 更新交接和重启，减少重复自检与误回退，保留设备授权、店铺资料和历史任务。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.12.xyenc",
-  "bytes": 1068702,
-  "sha256": "2190ba243d9de98e021fb66cddaa53992f731ca0aa70209ce126fb9817cbee50",
-  "zipBytes": 1068670,
-  "zipSha256": "43fb7c4813f3ced6594198f696b8a6e32ca6ec28100ddcbcf7674bd3015ced24",
+  "file": "xiaoying-app-1.0.13.xyenc",
+  "bytes": 1069417,
+  "sha256": "f5b96ca0c7dd7d95665c8b5f5a41beff0f0310eb2882ea4fef291da7aff16910",
+  "zipBytes": 1069385,
+  "zipSha256": "a4c7238647242b264ad9cb9f1c75506dfa87d9f7037eb3cc66533242fc4bfa9a",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "signature": "THkTgmX3KDM//4v9GSPxfr07oLYPDqEf3tJyjSXPWNRlamdKl3S6TinU2wKZdcTctq1t5NvDBxOhf6GQcNT4AA=="
+  "signature": "cIvsI1n9d9xrcIClMCCCREsnuUl5v/qpq9UlIPpRj6Tpws7vTGsAxvwfZNErAMilTcN+cO0h9BmQQh3RJ/5MBQ=="
 }
