@@ -1,13 +1,13 @@
 {
   "appId": "xiaoying-desktop",
-  "version": "1.0.18",
-  "notes": "新增生图多品牌透明 Logo 合成（内置拉夏贝尔淑翩黑/白标与自定义品牌透明 PNG 模板管理，左上角实时透明叠层预览，严格执行主图/750/详情加标、SKU 按需可选、白底图与尺码图永不加标）与内置 Python OpenCV 多核高速批量渲染导出/免解压直通去发品（带内容寻址缓存、实时进度与中途安全取消，零全局 Python 环境依赖）。",
+  "version": "1.0.19",
+  "notes": "升级为可自由缩放的标准 Windows 桌面客户端（极简 Apple 毛玻璃 + 经典苹果蓝 #0071E3，默认 1120x740 不挡抖店浏览器，保留可选置顶）；新增本地衣服底图批量上传换装与本机持久化模特底图库；生图默认对齐换装与原生 3:4 竖图且默认保留原背景，导出与直传发品统一经过多核 OpenCV 自动去硬白边裁图与品牌 Logo 合成；完整迁入抖音主标题优选、导购短标题、商品属性净化（非必填其他属性仅保留适用人群/产地/上市时间三项）及主图视频自动上传校验。",
   "format": "xyenc-v1",
-  "file": "xiaoying-app-1.0.18.xyenc",
-  "bytes": 1280899,
-  "sha256": "f04f4f902f3a763797e422ecb0f8e7a92101da3cc01bf0dee136335f700462ec",
-  "zipBytes": 1280867,
-  "zipSha256": "9f8245bc8c8a96e00940e40c70765b82b6419f2e3aec61eb7a630dc74137d4d2",
+  "file": "xiaoying-app-1.0.19.xyenc",
+  "bytes": 1318653,
+  "sha256": "ff43c182fe23a9ac12d46299a1c05fe6f2fe262c5aa4fea9de926c206e3c6955",
+  "zipBytes": 1318621,
+  "zipSha256": "f84704c2492ded1c62ffd556d96ab84030ce4fe958d1dc6f5a09c32b0fbb2b5f",
   "baseDigest": "ce674963eb15ce578a957208b4199b8211e95b02f9e119d596ba54dc4bacb811",
-  "signature": "ArORZ58NVkEWucJcrTF0Ko9g5IQYEYt/VrGaX5vqU+mqKxYIzbcx+eXlNZmbpW1w7mJivx6ZWvEmr1qnL3OJCQ=="
+  "signature": "dZviy5kYr1GwWDVLRORkXQJDsn6t8aE338oN6lZr+C2O+TCV3jMlmiGkLADbo27K76tdc+RS68nceYTmAq47AQ=="
 }
